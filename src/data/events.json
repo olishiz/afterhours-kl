@@ -1,65 +1,8 @@
 {
-  "lastUpdated": "2026-11-30T09:53:33.640Z",
+  "lastUpdated": "2026-12-01T17:26:14.500Z",
   "timezone": "Asia/Kuala_Lumpur",
   "coverage": "Public-source curation, not an exhaustive inventory. Times and prices remain subject to organizer changes.",
   "events": [
-    {
-      "id": "cloudjoi-b67d0f58a133",
-      "title": "Douglas Lim: WIP it Good!",
-      "venue": "BoboKL",
-      "area": "Bangsar",
-      "region": "Kuala Lumpur",
-      "category": "Comedy",
-      "genres": [],
-      "startAt": "2026-11-30T20:30:00+08:00",
-      "endAt": "2026-11-30T22:30:00+08:00",
-      "price": "RM150",
-      "image": "https://cdn.cloudjoi.com/153834/conversions/cover-7330-douglas-lim-wip-it-good-web.jpg",
-      "url": "https://www.cloudjoi.com/shows/7330-douglas-lim-wip-it-good",
-      "source": "CloudJoi",
-      "description": "Malaysia’s comedy heavyweight Douglas Lim returns to BoboKL with WIP IT GOOD!, bringing his signature sharp wit, hilarious observations and unmistakably Malaysian humour to the stage. Expect an e",
-      "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
-      "featured": false
-    },
-    {
-      "id": "cloudjoi-9e1bcfe00dc3",
-      "title": "Douglas Lim: WIP it Good!",
-      "venue": "BoboKL",
-      "area": "Bangsar",
-      "region": "Kuala Lumpur",
-      "category": "Comedy",
-      "genres": [],
-      "startAt": "2026-12-01T20:30:00+08:00",
-      "endAt": "2026-12-01T22:30:00+08:00",
-      "price": "RM150",
-      "image": "https://cdn.cloudjoi.com/153834/conversions/cover-7330-douglas-lim-wip-it-good-web.jpg",
-      "url": "https://www.cloudjoi.com/shows/7330-douglas-lim-wip-it-good",
-      "source": "CloudJoi",
-      "description": "Malaysia’s comedy heavyweight Douglas Lim returns to BoboKL with WIP IT GOOD!, bringing his signature sharp wit, hilarious observations and unmistakably Malaysian humour to the stage. Expect an e",
-      "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
-      "featured": false
-    },
-    {
-      "id": "cloudjoi-819bc628c085",
-      "title": "Comedy Open Mic Experience - COME",
-      "venue": "Studio Yabai X",
-      "area": "Kuala Lumpur",
-      "region": "Kuala Lumpur",
-      "category": "Comedy",
-      "genres": [],
-      "startAt": "2026-12-01T21:00:00+08:00",
-      "endAt": "2026-12-01T23:00:00+08:00",
-      "price": "From RM25",
-      "image": "https://cdn.cloudjoi.com/158843/conversions/cover-7904-comedy-open-mic-experience-come-web.jpg",
-      "url": "https://www.cloudjoi.com/shows/7904-comedy-open-mic-experience-come",
-      "source": "CloudJoi",
-      "description": "Comedy Open Mic Experience is where rising and seasoned comedians come together to test fresh jokes, experiment with new ideas, and create unforgettable moments live on stage.",
-      "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
-      "featured": false
-    },
     {
       "id": "cloudjoi-d5db78ca0b4e",
       "title": "Douglas Lim: WIP it Good!",
@@ -76,7 +19,7 @@
       "source": "CloudJoi",
       "description": "Malaysia’s comedy heavyweight Douglas Lim returns to BoboKL with WIP IT GOOD!, bringing his signature sharp wit, hilarious observations and unmistakably Malaysian humour to the stage. Expect an e",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -95,7 +38,7 @@
       "source": "CloudJoi",
       "description": "The Making Of Jokes is an open mic stand-up comedy show where newbies & experienced comedians test new jokes. This is where jokes get manufactured and polished. Come & experience raw stand-up com",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -114,7 +57,26 @@
       "source": "CloudJoi",
       "description": "CHEAPEST in Town and HIGHEST VALUE FOR MONEY! Yap SomeMore presents Comedy Mixtape this WEDNESDAY and THURSDAY! Packed with EXPERIENCED comedians and 100% LOCAL Malaysian Vibesss Near Me! It's a ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-3d72d3887c5f",
+      "title": "Bell 傅熙雅｜Life Goes Tuk Tuk 開放彩排 / Open Rehearsal",
+      "venue": "EI Base café",
+      "area": "Kuala Lumpur",
+      "region": "Kuala Lumpur",
+      "category": "Live music",
+      "genres": [],
+      "startAt": "2026-12-03T18:00:00+08:00",
+      "endAt": "2026-12-03T20:00:00+08:00",
+      "price": "RM46.66",
+      "image": "https://cdn.cloudjoi.com/159584/conversions/cover-7961-bell-life-goes-tuk-tuk-open-rehearsal-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7961-bell-life-goes-tuk-tuk-open-rehearsal",
+      "source": "CloudJoi",
+      "description": "A limited 30-seat caf&eacute; open rehearsal with Bell Fu 傅熙雅, 6:00–8:00 PM on 3 Dec 2026 at EI Base (Creative Caf&eacute;), two days before Life Goes Tuk Tuk at Limapulo. Tickets are RM49.90 (in",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -133,7 +95,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST in Town and HIGHEST VALUE FOR MONEY! Yap SomeMore presents Comedy Mixtape this WEDNESDAY and THURSDAY! Packed with EXPERIENCED comedians and 100% LOCAL Malaysian Vibesss Near Me! It's a ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -152,7 +114,7 @@
       "source": "CloudJoi",
       "description": "Take a trip through the greatest love songs and heartbreak anthems of the 90s and beyond with Nazar Zulkafli in Love Me Like It’s 1999. Featuring timeless hits from Whitney Houston, Adele, Coldpl",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -171,7 +133,7 @@
       "source": "CloudJoi",
       "description": "2026最后一场！！！ 全靠现场随机应变的无剧本即兴喜剧表演 让坐在观众席的你，决定整场演出的疯狂走向！",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -190,7 +152,7 @@
       "source": "Where to Party",
       "description": "Club nights at Drip Kuala Lumpur. Scheduled for 3 December 2026 at 9:30 pm MYT.",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -212,7 +174,7 @@
       "source": "Where to Party",
       "description": "FACE 3 KUALA LUMPUR PRESENTS - RESTRICTED Enter the underground. Leave the ordinary behind. RESTRICTED takes over Face 3 Kuala Lumpur for a night fueled by heavy kicks, hypnotic rhythms, and unst",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -235,7 +197,7 @@
       "source": "Where to Party",
       "description": "This December 4th, Above & Beyond will bring their new event concept, Anjunabeats Warehouse to Kuala Lumpur, an extension of their four-date tour across the UK. Inspired by the energy at their An",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -254,7 +216,7 @@
       "source": "CloudJoi",
       "description": "For the first time ever, British legends SLOWDIVE are bringing their definitive, genre-defining shoegaze masterpiece to Malaysia!",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -273,7 +235,7 @@
       "source": "CloudJoi",
       "description": "Look Above for a sneak peak at your seats!",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -292,7 +254,7 @@
       "source": "CloudJoi",
       "description": "Joanne Kam is back. And she's got new things to say. Brand-new material. Unfiltered thoughts. Stories that probably shouldn't be told in public — but this is Joanne Kam, so here we are. Come watc",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -311,7 +273,7 @@
       "source": "CloudJoi",
       "description": "Relive the best of the ’90s and 2000s with Freida and the band, featuring hits from Blink-182, Spice Girls, Alanis Morissette, No Doubt, The Corrs, Sophie Ellis-Bextor and more. A night of nostal",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -328,9 +290,9 @@
       "image": "https://cdn.cloudjoi.com/158920/conversions/cover-7911-joko-noko-1-web.jpg",
       "url": "https://www.cloudjoi.com/shows/7911-joko-noko-1",
       "source": "CloudJoi",
-      "description": "A bunch of us comics with a bunch of our classic jokes to be retired",
+      "description": "After years of crafting jokes, making sense of life through comedy, Arul is finally bringing his own show to the stage with other great comics, Zul, Preshant & Suria. Expect cheeky storytelling a",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -349,7 +311,7 @@
       "source": "CloudJoi",
       "description": "Ever wonder what to do on Friday night? or is it the first time you are in Kuala Lumpur, Malaysia? Yap SomeMore brings you Comedy Night Live vol. 9 NEAR YOU for a night of laughs and comedy chaos",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -363,12 +325,31 @@
       "startAt": "2026-12-04T21:00:00+08:00",
       "endAt": "2026-12-04T23:00:00+08:00",
       "price": "From RM40",
-      "image": "https://cdn.cloudjoi.com/159407/conversions/cover-7937-just-jokes-against-humanity-a-special-themed-comedy-experience-hosted-web.jpg",
+      "image": "https://cdn.cloudjoi.com/159557/conversions/cover-7937-just-jokes-against-humanity-a-special-themed-comedy-experience-hosted-web.jpg",
       "url": "https://www.cloudjoi.com/shows/7937-just-jokes-against-humanity-a-special-themed-comedy-experience-hosted-by-nat-kang-live-at-pj-collective-petaling-jaya-friday-4th-december-2026-900pm-showtime",
       "source": "CloudJoi",
       "description": "THIS FRIDAY! Its JUST JOKES: AGAINST HUMANITY!!!! hosted by the dark and the best host NAT KANG! One part stand-up comedy, one part improv on-the-spot based on the card prompts YOU CHOOSE FOR US!",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "wheretoparty-bb0d8d5cb50c",
+      "title": "GOTEWELL FESTIVAL AFTERPARTY",
+      "venue": "Over and Above",
+      "area": "Kuala Lumpur",
+      "region": "Kuala Lumpur",
+      "category": "Festivals",
+      "genres": [],
+      "startAt": "2026-12-04T22:00:00+08:00",
+      "endAt": "2026-12-05T03:00:00+08:00",
+      "price": "RM48",
+      "image": "https://cdn.whereto.party/media/events/4eb58480-1250-440d-81e1-f55c110f11de.png",
+      "url": "https://whereto.party/events/gotewell-festival-afterparty",
+      "source": "Where to Party",
+      "description": "Festivals at Over and Above in Kuala Lumpur. Scheduled for 4 December 2026 at 10:00 pm MYT.",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -391,7 +372,7 @@
       "source": "Where to Party",
       "description": "GIRLS 2 THE BASEMENT by SBG x Nyota ˖ ݁♬⋆.˚𝄞 We’re dancing allll night longggg with this one. The girls are taking over BASEMENT KL with an all-female DJ lineup featuring Smooth Brain Girly, Nyo",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -413,7 +394,7 @@
       "source": "Where to Party",
       "description": "Ohrwurm is back once again with our year end show! To close our 2026 lineup, we are super excited to feature Japan’s Wata Igarashi (WIP / Dekmantel / Kompakt) @ Pisco KL this 4th December, with s",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -432,7 +413,7 @@
       "source": "Where to Party",
       "description": "Amkin Present: The Arrival 🖤 Reggio as a special guest 👻",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -454,7 +435,7 @@
       "source": "Where to Party",
       "description": "Looking for a place to UNLEASH YOUR RAGE AND INFINITE CHAOS? This is where you belong. The NEXT and DEADLIEST chapter begins. Intensity pushed beyond its breaking point. Bass at its absolute limi",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -475,7 +456,7 @@
       "source": "Where to Party",
       "description": "Our last one of the year. ✨ Rezonant Collective presents OBLIVION - AN UNCHARTED SPACE, AN UNWRITTEN SOUND. Experience chill-out and bass at sunset, followed by electro and tech-house as night fa",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -497,26 +478,7 @@
       "source": "Where to Party",
       "description": "🌊 WAVE CTRL 2.0 — THE SECOND WAVE! 🔥 Big Boyz Collective is back with another unforgettable pool party experience! Get ready for an exciting night of Afrobeats, Amapiano & Afro House, bringing ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
-      "featured": false
-    },
-    {
-      "id": "cloudjoi-1aec9166ab01",
-      "title": "Ultimate Music Crawl II with The klpac Symphonic Band",
-      "venue": "Pentas 1, The Kuala Lumpur Performing Arts Centre (klpac)",
-      "area": "Sentul",
-      "region": "Kuala Lumpur",
-      "category": "Live music",
-      "genres": [],
-      "startAt": "2026-12-05T20:30:00+08:00",
-      "endAt": "2026-12-05T22:30:00+08:00",
-      "price": "From RM65",
-      "image": "https://cdn.cloudjoi.com/155652/conversions/cover-7513-ultimate-music-crawl-ii-with-the-klpac-symphonic-band-web.jpg",
-      "url": "https://www.cloudjoi.com/shows/7513-ultimate-music-crawl-ii-with-the-klpac-symphonic-band",
-      "source": "CloudJoi",
-      "description": "Buckle up for The klpac Symphonic Band’s best of the best offering, bringing you through different rhythms from around the world, cultural landscapes and musical adventures.",
-      "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -535,7 +497,7 @@
       "source": "CloudJoi",
       "description": "THIS SATURDAY! NEW JOKES NIGHT is back at PJ Collective in Petaling Jaya!! a night of experimental stand-up, new jokes, FRESH IDEAS, really good comics and maybe some secret guests AND ME AND U A",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -554,7 +516,7 @@
       "source": "CloudJoi",
       "description": "OMG A LIVE WEEKEND SHOW for family?? Yesss pleasee THIS SATURDAY, the first everrrr in one and only Comedy Club in the whole MALAYSIA @KL Comedy Corner, Sunway! We have got alot queries for Famil",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -573,7 +535,7 @@
       "source": "CloudJoi",
       "description": "Brendan de Cruz and his band bring Nirvana’s legendary MTV Unplugged performance to BoboKL. Stripped back, raw and intimate, experience the music of Kurt Cobain and Nirvana through an acoustic tr",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -592,7 +554,7 @@
       "source": "Where to Party",
       "description": "✨ FILMFAIR PRESENTS: THE BOLLYWOOD DIWALI ✨ On 5th December, KL gets the Diwali Afterparty Party like no other. Step into an unforgettable night at Marquis Sky Lounge, where the lights of Kuala L",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -611,7 +573,26 @@
       "source": "Where to Party",
       "description": "GREMORY PRESENTS RAVE FOR A CAUSE: RETURNS 🎗️🩷 Malaysia’s first-ever hardstyle charity rave returns for its second edition! This December, we come together for something bigger than the music, ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "wheretoparty-fb345b3ed9c3",
+      "title": "CURRENT by Uncanny Valley Studios",
+      "venue": "Sky Society KL",
+      "area": "Kuala Lumpur",
+      "region": "Kuala Lumpur",
+      "category": "Club nights",
+      "genres": [],
+      "startAt": "2026-12-06T17:00:00+08:00",
+      "endAt": "2026-12-06T22:00:00+08:00",
+      "price": "RM35",
+      "image": "https://cdn.whereto.party/media/events/fccfa117-90a7-4009-88e6-a32162e9eb70.jpg",
+      "url": "https://whereto.party/events/current-by-uncanny-valley-studios",
+      "source": "Where to Party",
+      "description": "We’re throwing a party to turn the lights on. 💡 This Sunday, we’re taking Gift of Light II to the dance floor. Join us at Sky Society for CURRENT, a sunset fundraiser by Uncanny Valley Studios (",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -632,7 +613,7 @@
       "source": "Where to Party",
       "description": "ILLUM TAKEOVER TOUR: Mantra Rooftop KL ☀️ Afro hits different under the sun. For the second stop of the ILLUM Takeover Tour, we're taking our infectious Afro energy to the skies at Mantra Rooftop",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -653,7 +634,7 @@
       "source": "CloudJoi",
       "description": "Celebrate the warmth of the festive season with WVC Jazz and Janelle Amelia in Home in Time for Christmas. An evening of jazzy Christmas favourites, beautiful vocals and festive cheer, bringing t",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": true
     },
     {
@@ -672,7 +653,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST in Town and HIGHEST VALUE FOR MONEY! Yap SomeMore presents Comedy Mixtape this WEDNESDAY and THURSDAY! Packed with EXPERIENCED comedians and 100% LOCAL Malaysian Vibesss Near Me! It's a ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -693,7 +674,7 @@
       "source": "CloudJoi",
       "description": "Step into the glamour of old Shanghai as WVC Jazz and May Mow bring the golden age of Chinese jazz to life. Expect nostalgic melodies, elegant arrangements and a captivating evening inspired by S",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": true
     },
     {
@@ -714,7 +695,7 @@
       "source": "Where to Party",
       "description": "Straight from Thaba Nchu, South Africa, Bun Xapa brings his signature Afro House sound to Kuala Lumpur. Known for blending Afro, Deep and Tech House, Bun Xapa has built an international following",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -735,7 +716,7 @@
       "source": "Where to Party",
       "description": "5pm onwardsTHREE COLLECTIVES. ONE NIGHT. ONE TAKEOVER. OKY takes over Kwai Chai Hong. Bringing together the energy, sounds and identities of YKO, KYO and KIKYO, this December, we're stepping out ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -754,7 +735,7 @@
       "source": "CloudJoi",
       "description": "THE BEST SHOW IN TOWN WRAPS UP THE YEAR WITH A FINALE YOU WOULDN'T WANNA MISS!",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -775,7 +756,7 @@
       "source": "CloudJoi",
       "description": "Award-winning jazz vocalist Junji Delfino and acclaimed pianist David Gomes return to BoboKL for an intimate evening of jazz, accompanied by Julian Chan on saxophone, Jeremy Quek on bass and KJ W",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -794,7 +775,7 @@
       "source": "CloudJoi",
       "description": "Get ready for a night of laughs at FYEO Stand-Up Comedy Open Mic Night, Episode 1 with an ‘almost’ all female line-up! Catch Malaysia's rising comedy talents, hosted by Marissa Wong, PLUS a secre",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -816,7 +797,7 @@
       "source": "Where to Party",
       "description": "DRIP KL PRESENTS: MASSANO ONE NIGHT. ONE DANCEFLOOR. A JOURNEY INTO THE SOUND OF TECHNO. Kuala Lumpur, get ready. One of the biggest names in the global scene, MASSANO (@massanomusic), is coming ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -835,7 +816,7 @@
       "source": "Where to Party",
       "description": "VOL. 1 was so nice, we had to do it twice. VOL. 2 is our response to the love and energy you brought to Pisco (@pisco_kl) as we introduced the venue to our UK Sounds sonic identity. If you like a",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -858,7 +839,7 @@
       "source": "Where to Party",
       "description": "Get into the rhythm with WET Sessions, headlined by French electronic music artist Rodriguez Jr. Bringing over two decades of musical innovation, he takes to the rooftop with his signature blend ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -877,7 +858,7 @@
       "source": "CloudJoi",
       "description": "今年的最后一场活动， 【不二即兴夜】收尾今年剧场生活！",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -896,7 +877,7 @@
       "source": "CloudJoi",
       "description": "5 artists. 1 black box.",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -915,7 +896,28 @@
       "source": "CloudJoi",
       "description": "THE BEST SHOW IN TOWN WRAPS UP THE YEAR WITH A FINALE YOU WOULDN'T WANNA MISS!",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-f84c0eea7751",
+      "title": "ROCKHAUZ Volume 2",
+      "venue": "Petai Belalang",
+      "area": "Kuala Lumpur",
+      "region": "Kuala Lumpur",
+      "category": "Live music",
+      "genres": [
+        "Rock"
+      ],
+      "startAt": "2026-12-12T20:00:00+08:00",
+      "endAt": "2026-12-12T22:00:00+08:00",
+      "price": "From RM37",
+      "image": "https://cdn.cloudjoi.com/155843/conversions/cover-7742-rockhauz-volume-2-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7742-rockhauz-volume-2",
+      "source": "CloudJoi",
+      "description": "Mari kita ber- Rock n Roll! 🤘🏼",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -934,7 +936,7 @@
       "source": "CloudJoi",
       "description": "今年的最后一场活动， 【不二即兴夜】收尾今年剧场生活！",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -955,7 +957,7 @@
       "source": "CloudJoi",
       "description": "Get into the swing of things with The Frankie Sixes! Led by Reza Salleh, this six-piece ensemble brings their signature blend of original Malaysian swing jazz, timeless standards and playful stor",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -974,28 +976,7 @@
       "source": "CloudJoi",
       "description": "THE BEST SHOW IN TOWN WRAPS UP THE YEAR WITH A FINALE YOU WOULDN'T WANNA MISS!",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
-      "featured": false
-    },
-    {
-      "id": "wheretoparty-a0f5ff2d35e4",
-      "title": "Not A Bounce",
-      "venue": "Not A Club",
-      "area": "Kuala Lumpur",
-      "region": "Kuala Lumpur",
-      "category": "Jazz & Soul",
-      "genres": [
-        "Soul"
-      ],
-      "startAt": "2026-12-12T21:30:00+08:00",
-      "endAt": "2026-12-13T04:00:00+08:00",
-      "price": "RM35",
-      "image": "https://cdn.whereto.party/media/events/023c8778-d343-4913-b924-f2d84021a8e9.jpg",
-      "url": "https://whereto.party/events/not-a-bounce",
-      "source": "Where to Party",
-      "description": "🚨 CALLING ALL BOUNCE HEADS 🚨 Get ready to feel every single beat. On December 12th, Oscill8 & NOT A CLUB are bringing you NOT A BOUNCE—an absolute sensory overload designed for those who live f",
-      "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1016,7 +997,7 @@
       "source": "CloudJoi",
       "description": "Early Bird: 20% OFF. Book early and save on your tickets. Until 22nd November 2026. PROMO CODE: TUTAN20",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1035,7 +1016,7 @@
       "source": "CloudJoi",
       "description": "Dasha Logan, Izen Kong and Nish Tham reunite for a festive evening featuring Christmas favourites like The Christmas Song, O Holy Night, Snowman and Man with the Bag, delivered with beautiful voc",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1054,7 +1035,7 @@
       "source": "CloudJoi",
       "description": "Comedy Open Mic Experience is where rising and seasoned comedians come together to test fresh jokes, experiment with new ideas, and create unforgettable moments live on stage.",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1073,7 +1054,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST in Town and HIGHEST VALUE FOR MONEY! Yap SomeMore presents Comedy Mixtape this WEDNESDAY and THURSDAY! Packed with EXPERIENCED comedians and 100% LOCAL Malaysian Vibesss Near Me! It's a ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1092,7 +1073,7 @@
       "source": "CloudJoi",
       "description": "The Making Of Jokes is an open mic stand-up comedy show where newbies & experienced comedians test new jokes. This is where jokes get manufactured and polished. Come & experience raw stand-up com",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1113,7 +1094,7 @@
       "source": "CloudJoi",
       "description": "The third chapter of the PAN Signature Series pulls back the curtain on a Janet Lee you have yet to meet. Bold, seductive and unapologetic, she steps into a new incarnation where jazz meets burle",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1132,7 +1113,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST in Town and HIGHEST VALUE FOR MONEY! Yap SomeMore presents Comedy Mixtape this WEDNESDAY and THURSDAY! Packed with EXPERIENCED comedians and 100% LOCAL Malaysian Vibesss Near Me! It's a ",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1153,7 +1134,7 @@
       "source": "CloudJoi",
       "description": "The third chapter of the PAN Signature Series pulls back the curtain on a Janet Lee you have yet to meet. Bold, seductive and unapologetic, she steps into a new incarnation where jazz meets burle",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1172,7 +1153,26 @@
       "source": "CloudJoi",
       "description": "Dasha Logan pays tribute to the legendary Amy Winehouse in Help Yourself, celebrating the unmistakable voice, raw emotion and soulful sound that made her one of music’s most unforgettable artists",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-55188b4dd2a2",
+      "title": "THAT SHOW: Christmas Edition with Ming Yue & Jenhan!",
+      "venue": "Gen Space",
+      "area": "Petaling Jaya",
+      "region": "Selangor",
+      "category": "Comedy",
+      "genres": [],
+      "startAt": "2026-12-19T20:30:00+08:00",
+      "endAt": "2026-12-19T22:30:00+08:00",
+      "price": "RM70",
+      "image": "https://cdn.cloudjoi.com/158973/conversions/cover-7930-that-show-christmas-edition-with-ming-yue-jenhan-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7930-that-show-christmas-edition-with-ming-yue-jenhan",
+      "source": "CloudJoi",
+      "description": "They're BACK. Same size, same height, new material - and this time, they have friends.",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1191,7 +1191,7 @@
       "source": "CloudJoi",
       "description": "Dasha Logan pays tribute to the legendary Amy Winehouse in Help Yourself, celebrating the unmistakable voice, raw emotion and soulful sound that made her one of music’s most unforgettable artists",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1210,7 +1210,7 @@
       "source": "CloudJoi",
       "description": "Celebrate Christmas with the incredible Elvira Arul as she returns to BoboKL for three festive nights! Expect powerhouse vocals, soulful Christmas classics, plenty of laughter and the warmth of a",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1229,7 +1229,7 @@
       "source": "CloudJoi",
       "description": "Celebrate Christmas with BIG laughs! 🎄 Join Spicy Dicey Comedy for a festive stand-up comedy open mic night at Hangover PJ on 23rd December. Great comedians, cheeky humour and special goodie bag",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1248,7 +1248,7 @@
       "source": "CloudJoi",
       "description": "Celebrate Christmas with the incredible Elvira Arul as she returns to BoboKL for three festive nights! Expect powerhouse vocals, soulful Christmas classics, plenty of laughter and the warmth of a",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1267,7 +1267,26 @@
       "source": "CloudJoi",
       "description": "Celebrate Christmas with the incredible Elvira Arul as she returns to BoboKL for three festive nights! Expect powerhouse vocals, soulful Christmas classics, plenty of laughter and the warmth of a",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-b3db0c66cc82",
+      "title": "NEW YEAR's EVE with Al Terry's Blues Syndicate",
+      "venue": "BoboKL",
+      "area": "Bangsar",
+      "region": "Kuala Lumpur",
+      "category": "Live music",
+      "genres": [],
+      "startAt": "2026-12-31T22:00:00+08:00",
+      "endAt": "2027-01-01T00:00:00+08:00",
+      "price": "RM300",
+      "image": "https://cdn.cloudjoi.com/159117/conversions/cover-7785-new-years-eve-with-al-terrys-blues-syndicate-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7785-new-years-eve-with-al-terrys-blues-syndicate",
+      "source": "CloudJoi",
+      "description": "Ring in the New Year with Al Terry’s Blues Syndicate, feat. Josh Thomas on vocals and guitar. The Big Bobo Blues Blowout kicks off at 10PM and keeps the music rolling until midnight. Enjoy a glas",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1286,7 +1305,26 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-a0bce2fccebc",
+      "title": "陳嫺靜Hsien Ching 下次再見 See you next time — 東地球巡迴 East Earth Tour - 馬來西亞 Malaysia",
+      "venue": "JAM PJ",
+      "area": "Petaling Jaya",
+      "region": "Selangor",
+      "category": "Live music",
+      "genres": [],
+      "startAt": "2027-01-09T19:00:00+08:00",
+      "endAt": "2027-01-09T21:00:00+08:00",
+      "price": "From RM218",
+      "image": "https://cdn.cloudjoi.com/156776/conversions/cover-7776-hsien-ching-see-you-next-time-east-earth-tour-malaysia-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7776-hsien-ching-see-you-next-time-east-earth-tour-malaysia",
+      "source": "CloudJoi",
+      "description": "東半邊的地球長什麼樣子呢？ 我們決定要出發一探究竟 𓅮 期待看到 you you you 的每一張臉 再一同說聲 ( ) 下次再見 See you next time ⋆&deg;&bull;☁︎⋆ jika boleh hepi hepi , siapa nak sad ? 前陣子沸沸揚揚地被敲碗 we heard you 1月9日，陳嫺靜確定落地馬來西亞！（據說還帶來了 full ",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1305,7 +1343,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1324,7 +1362,64 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-7de515f73857",
+      "title": "Tonight with the 3 Tenors",
+      "venue": "Pentas 1, The Kuala Lumpur Performing Arts Centre (klpac)",
+      "area": "Sentul",
+      "region": "Kuala Lumpur",
+      "category": "Live music",
+      "genres": [],
+      "startAt": "2027-01-15T20:30:00+08:00",
+      "endAt": "2027-01-15T22:30:00+08:00",
+      "price": "From RM80",
+      "image": "https://cdn.cloudjoi.com/158834/conversions/cover-7879-tonight-with-the-3-tenors-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7879-tonight-with-the-3-tenors",
+      "source": "CloudJoi",
+      "description": "For the first time ever, klpac is mounting Tonight with the 3 Tenors – a celebration of music, artistry and passion with The klpac Orchestra. This is also klpac’s first fundraising fundraising sh",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-6cbe20f5794a",
+      "title": "PAPADOM SPEAKS: SHAQ MUNISAMY LIVE KL STAND UP COMEDY SPECIAL 2027",
+      "venue": "KL Comedy Corner",
+      "area": "Subang Jaya",
+      "region": "Selangor",
+      "category": "Comedy",
+      "genres": [],
+      "startAt": "2027-01-16T20:15:00+08:00",
+      "endAt": "2027-01-16T22:15:00+08:00",
+      "price": "From RM50",
+      "image": "https://cdn.cloudjoi.com/158295/conversions/cover-7889-papadom-speaks-shaq-munisamy-live-kl-stand-up-comedy-special-2027-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7889-papadom-speaks-shaq-munisamy-live-kl-stand-up-comedy-special-2027",
+      "source": "CloudJoi",
+      "description": "Papadom Speaks: Shaq Munisamy Live Stand Up Comedy Special Malaysia’s rising star, Shaq Munisamy, debuts her brand new solo show, Papadom Speaks. Messy, spicy, and slightly hissy live stand up co",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-670e97b7383a",
+      "title": "Tonight with the 3 Tenors",
+      "venue": "Pentas 1, The Kuala Lumpur Performing Arts Centre (klpac)",
+      "area": "Sentul",
+      "region": "Kuala Lumpur",
+      "category": "Live music",
+      "genres": [],
+      "startAt": "2027-01-16T20:30:00+08:00",
+      "endAt": "2027-01-16T22:30:00+08:00",
+      "price": "From RM80",
+      "image": "https://cdn.cloudjoi.com/158834/conversions/cover-7879-tonight-with-the-3-tenors-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7879-tonight-with-the-3-tenors",
+      "source": "CloudJoi",
+      "description": "For the first time ever, klpac is mounting Tonight with the 3 Tenors – a celebration of music, artistry and passion with The klpac Orchestra. This is also klpac’s first fundraising fundraising sh",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1343,7 +1438,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1362,7 +1457,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     },
     {
@@ -1381,7 +1476,26 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2026-11-30T09:53:33.640Z",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
+      "featured": false
+    },
+    {
+      "id": "cloudjoi-6d34eb2c6e89",
+      "title": "Jason Cheny - Compound Interest Tour 2027 Live In Malaysia",
+      "venue": "EX8, Subang",
+      "area": "Subang Jaya",
+      "region": "Selangor",
+      "category": "Comedy",
+      "genres": [],
+      "startAt": "2027-05-22T20:00:00+08:00",
+      "endAt": "2027-05-22T22:00:00+08:00",
+      "price": "From RM108",
+      "image": "https://cdn.cloudjoi.com/152353/conversions/cover-7536-jason-cheny-compound-interest-tour-2027-live-in-malaysia-web.jpg",
+      "url": "https://www.cloudjoi.com/shows/7536-jason-cheny-compound-interest-tour-2027-live-in-malaysia",
+      "source": "CloudJoi",
+      "description": "Jason Cheny is heading back to Malaysia! Keep scrolling for more info!",
+      "kind": "event",
+      "verifiedAt": "2026-12-01T17:26:14.500Z",
       "featured": false
     }
   ],
@@ -1391,8 +1505,8 @@
       "name": "CloudJoi",
       "url": "https://www.cloudjoi.com/",
       "status": "active",
-      "lastChecked": "2026-11-30T09:53:33.640Z",
-      "count": 52,
+      "lastChecked": "2026-12-01T17:26:14.500Z",
+      "count": 57,
       "note": "Public Malaysian ticket listings; evening music, concerts and comedy in KL / Selangor. Ticket fees may apply."
     },
     {
@@ -1400,8 +1514,8 @@
       "name": "Where to Party",
       "url": "https://whereto.party/in/kuala-lumpur",
       "status": "active",
-      "lastChecked": "2026-11-30T09:53:33.640Z",
-      "count": 18,
+      "lastChecked": "2026-12-01T17:26:14.500Z",
+      "count": 19,
       "note": "Public organizer-submitted club nights. Confirm door policies with the organizer."
     },
     {
@@ -1409,7 +1523,7 @@
       "name": "Luma",
       "url": "https://luma.com/kuala-lumpur",
       "status": "active",
-      "lastChecked": "2026-11-30T09:53:33.640Z",
+      "lastChecked": "2026-12-01T17:26:14.500Z",
       "count": 0,
       "note": "Public events from the Kuala Lumpur city calendar. Only nightlife listings are kept."
     }
