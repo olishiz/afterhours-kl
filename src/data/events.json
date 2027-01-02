@@ -1,25 +1,27 @@
 {
-  "lastUpdated": "2027-01-01T08:24:51.350Z",
+  "lastUpdated": "2027-01-02T07:45:54.405Z",
   "timezone": "Asia/Kuala_Lumpur",
   "coverage": "Public-source curation, not an exhaustive inventory. Times and prices remain subject to organizer changes.",
   "events": [
     {
-      "id": "wheretoparty-4ae777dea3c0",
-      "title": "WESUFO ALL NIGHT LONG",
-      "venue": "Over and Above",
+      "id": "wheretoparty-50e528aa80bc",
+      "title": "New Year Weekender",
+      "venue": "Neo Bar KL",
       "area": "Kuala Lumpur",
       "region": "Kuala Lumpur",
-      "category": "Live music",
-      "genres": [],
-      "startAt": "2027-01-01T22:00:00+08:00",
-      "endAt": "2027-01-02T03:00:00+08:00",
-      "price": "RM68",
-      "image": "https://cdn.whereto.party/media/events/72b8a1c4-7d0f-46da-a677-1ec523f86dc3.jpg",
-      "url": "https://whereto.party/events/wesufo-all-night-long",
+      "category": "Club nights",
+      "genres": [
+        "House"
+      ],
+      "startAt": "2027-01-01T21:30:00+08:00",
+      "endAt": "2027-01-03T02:00:00+08:00",
+      "price": "Free",
+      "image": "https://cdn.whereto.party/media/events/000bc42b-6b10-40aa-9c09-117b9c85462a.jpg",
+      "url": "https://whereto.party/events/new-year-weekender",
       "source": "Where to Party",
-      "description": "WESUFO ALL NIGHT LONG First Friday. First dance of 2027. On New Year’s Day, WESUFO take over the booth at Over & Above from open to close. With five hours to play, the duo have room for the recor",
+      "description": "Neo Bar KL 1,2 January 2027 The new year weekend celebrations continue with some delightful grooves to start your year right. Pick your potion and let’s celebrate! Fri, January 1 : Wavey 9:30-11:",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -38,7 +40,7 @@
       "source": "Where to Party",
       "description": "THE LAST DANCE The first Saturday of 2027. One more reason to stay out late. Meet us on the dance floor at Over & Above on 2 January. Doors open at 10 PM. Bring the friends who always say “one la",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -59,7 +61,7 @@
       "source": "CloudJoi",
       "description": "WVC Jazz, Jeffery and Kaho revisit the Cantonese and Mandarin hits of the ’80s and ’90s. Hear the melodies you grew up with, reimagined with a live jazz band at BoboKL.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -78,7 +80,7 @@
       "source": "CloudJoi",
       "description": "Comedy Open Mic Experience is where rising and seasoned comedians come together to test fresh jokes, experiment with new ideas, and create unforgettable moments live on stage.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -97,7 +99,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -118,7 +120,7 @@
       "source": "CloudJoi",
       "description": "WVC Jazz, Jeffery and Kaho revisit the Cantonese and Mandarin hits of the ’80s and ’90s. Hear the melodies you grew up with, reimagined with a live jazz band at BoboKL.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -137,7 +139,7 @@
       "source": "CloudJoi",
       "description": "The Making Of Jokes is an open mic stand-up comedy show where newbies & experienced comedians test new jokes. This is where jokes get manufactured and polished. Come & experience raw stand-up com",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -156,7 +158,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -175,7 +177,7 @@
       "source": "CloudJoi",
       "description": "Malam Malay Standup Open Mic - Pecah Mulut bakal berlangsung dengan gelak ketawa tanpa henti!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -196,7 +198,7 @@
       "source": "Where to Party",
       "description": "WE’RE BACK. STRONGER. LOUDER. AND READY TO MAKE HISTORY. 🖤 DE LA ZONA returns in 2027, bringing local underground sounds to a bigger stage. A movement built on one belief: LOCAL DJs DESERVE TO B",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -215,7 +217,7 @@
       "source": "CloudJoi",
       "description": "Lal Meri returns to BoboKL in a special restaging that tells a story of love, longing and devotion through Sufi, Bollywood and Tamil music. Written by Priya Narayanan, with performance and musica",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -234,7 +236,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -253,7 +255,7 @@
       "source": "CloudJoi",
       "description": "想听最道地的广东话笑话吗？ 来 广东话 Open Mic，新手也欢迎，保证让你笑出声！ Want some real Cantonese laughs? Join our Cantonese Open Mic — first-timers welcome, Confirm funny!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -272,7 +274,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -293,7 +295,7 @@
       "source": "CloudJoi",
       "description": "3 Course Fine Dining with Live Jazz in an intimate setting",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -312,7 +314,7 @@
       "source": "Where to Party",
       "description": "KL! Are you ready to vogue down?! 👀 KL Kiki Lounge and Vogue Down KL are taking over the Sky Society rooftop for a Vogue Night under the colorful KL skyline. Come join us for a fun night, whethe",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -331,7 +333,7 @@
       "source": "CloudJoi",
       "description": "東半邊的地球長什麼樣子呢？ 我們決定要出發一探究竟 𓅮 期待看到 you you you 的每一張臉 再一同說聲 ( ) 下次再見 See you next time ⋆&deg;&bull;☁︎⋆ jika boleh hepi hepi , siapa nak sad ? 前陣子沸沸揚揚地被敲碗 we heard you 1月9日，陳嫺靜確定落地馬來西亞！（據說還帶來了 full ",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -350,7 +352,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -369,7 +371,7 @@
       "source": "CloudJoi",
       "description": "Lal Meri returns to BoboKL in a special restaging that tells a story of love, longing and devotion through Sufi, Bollywood and Tamil music. Written by Priya Narayanan, with performance and musica",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -388,7 +390,7 @@
       "source": "Where to Party",
       "description": "Dubai to KL. No Compromises.🔥✈️🇦🇪🇲🇾 Straight out of Dubai and touching down in Kuala Lumpur for one night only, Dj Phisics is taking over the rooftop at Marquis Sky Lounge to shut down the 2",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -409,7 +411,7 @@
       "source": "Where to Party",
       "description": "BEAUZ is bringing their exclusive BADDIELAND tour back to Kuala Lumpur on 9 January 2027 at Lumina 360! This time, BADDIELAND is taking things to the next level with an immersive 360° stage exper",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -428,7 +430,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -447,7 +449,7 @@
       "source": "CloudJoi",
       "description": "Lal Meri returns to BoboKL in a special restaging that tells a story of love, longing and devotion through Sufi, Bollywood and Tamil music. Written by Priya Narayanan, with performance and musica",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -466,7 +468,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -485,7 +487,7 @@
       "source": "CloudJoi",
       "description": "Alexandria Kay takes the stage for an evening of musical theatre, featuring songs from Wicked, Miss Saigon, Waitress, Company, Cabaret and more, accompanied by a live band.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -504,7 +506,7 @@
       "source": "CloudJoi",
       "description": "Elvira Arul, Albert Sirimal and David Soh reunite at BoboKL for an intimate set of familiar songs. Come for Elvira’s powerhouse vocals, the interplay between two guitars, and the harmonies that b",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -523,7 +525,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -544,7 +546,7 @@
       "source": "CloudJoi",
       "description": "Janelle Arnelia and Anais bring ABBA to BoboKL for a night of disco and big singalongs. Think “Dancing Queen,” “Mamma Mia” and “Gimme! Gimme! Gimme!”: the songs you know by heart, even if you hav",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": true
     },
     {
@@ -563,7 +565,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -582,7 +584,7 @@
       "source": "CloudJoi",
       "description": "Cantonese opera master Madame Kam Sin Kiew returns to BoboKL. Exquisite costumes, expressive movements and extraordinary live vocals. With LIVE ENGLISH SURTITLES PROJECTED ABOVE THE PERFORMERS, y",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -596,12 +598,12 @@
       "startAt": "2027-01-14T20:30:00+08:00",
       "endAt": "2027-01-14T22:30:00+08:00",
       "price": "From RM15",
-      "image": "https://cdn.cloudjoi.com/162622/conversions/cover-8118-how-vol-1-27-web.jpg",
+      "image": "https://cdn.cloudjoi.com/162795/conversions/cover-8118-how-vol-1-27-web.jpg",
       "url": "https://www.cloudjoi.com/shows/8118-how-vol-1-27",
       "source": "CloudJoi",
-      "description": "欢迎来到 【HOW 笑？】试段子中文开放麦！这是一个充满笑声与未知的喜剧试验场，喜剧演员们将在这里带来全新、未经打磨的爆笑段子。准备好你的笑声，和我们一起度过一个轻松愉快的夜晚吧！",
+      "description": "欢迎来到 【HOW 笑？】试段子中文开放麦！ 这是一个充满笑声与未知的喜剧试验场，喜剧演员们将在这里带来全新、未经打磨的爆笑段子。 准备好你的笑声，和我们一起度过一个轻松愉快的夜晚吧！",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -620,7 +622,7 @@
       "source": "CloudJoi",
       "description": "Cantonese opera master Madame Kam Sin Kiew returns to BoboKL. Exquisite costumes, expressive movements and extraordinary live vocals. With LIVE ENGLISH SURTITLES PROJECTED ABOVE THE PERFORMERS, y",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -639,7 +641,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -658,7 +660,7 @@
       "source": "CloudJoi",
       "description": "Raikan muzik Padi Reborn bersama komuniti Sobat Padi Malaysia. Stage Fright mengajak anda semua untuk 'warm up' sebelum konsert Padi pada tanggal 30 Januari 2027 nanti. Pesta Sobat Padi 2027 16 J",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -680,7 +682,7 @@
       "source": "Where to Party",
       "description": "9ROCKERS PRESENT HARD SOCIETY: X-PANDABLES 16 JANUARY 2027 | MARQUIS SKY LOUNGE KL Something bigger is coming. Something harder is rising. Welcome to HARD SOCIETY: X-PANDABLES — a night dedicated",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -699,7 +701,7 @@
       "source": "CloudJoi",
       "description": "Cantonese opera master Madame Kam Sin Kiew returns to BoboKL. Exquisite costumes, expressive movements and extraordinary live vocals. With LIVE ENGLISH SURTITLES PROJECTED ABOVE THE PERFORMERS, y",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -718,7 +720,7 @@
       "source": "CloudJoi",
       "description": "Asyraf Kamal is a 190cm+ Malaysian Stand-up Comedian, despite being this tall and big he's just a child inside and has a very funny perspective on life!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -737,7 +739,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -756,7 +758,7 @@
       "source": "CloudJoi",
       "description": "Which song found you just when you needed it most? Melissa Indot brings Soundtrack of Becoming to BoboKL on 18 and 19 January, joined by Aleif Hamdan on guitar, Ray Shen on piano, Fahani on flute",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": true
     },
     {
@@ -775,7 +777,7 @@
       "source": "CloudJoi",
       "description": "Which song found you just when you needed it most? Melissa Indot brings Soundtrack of Becoming to BoboKL on 18 and 19 January, joined by Aleif Hamdan on guitar, Ray Shen on piano, Fahani on flute",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": true
     },
     {
@@ -794,7 +796,7 @@
       "source": "CloudJoi",
       "description": "Comedy Open Mic Experience is where rising and seasoned comedians come together to test fresh jokes, experiment with new ideas, and create unforgettable moments live on stage.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -813,7 +815,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -832,7 +834,7 @@
       "source": "CloudJoi",
       "description": "At KL’s only comedy competition, you decide which comics get more time on the mic. Come ready to laugh and vote for your favourite.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -854,7 +856,7 @@
       "source": "Where to Party",
       "description": "YKO Kuala Lumpur × SaturdaySelects × The Prime Fridays × Yung Mantra present ZAINAB Four crews, one selector, and a dancefloor without borders. SaturdaySelects is teaming up with YKO Kuala Lumpur",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -873,7 +875,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -895,7 +897,7 @@
       "source": "CloudJoi",
       "description": "Stanton Warriors are one of the electronic music pioneers bringing together UK garage, house and heavyweight bass into an explosive dancefloor experience. With the supports of local djs - Quint, ",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -914,7 +916,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -933,7 +935,7 @@
       "source": "CloudJoi",
       "description": "Kumar Karthigesu sets the poetry of Rumi, Kabir and Tagore to original music for sitar. With Vick Ramakrishnan on tabla, Under the Moonlight explores friendship, longing and the hope for peace. J",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -952,7 +954,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -973,7 +975,7 @@
       "source": "CloudJoi",
       "description": "Gabriela Che brings an evening of jazz standards and contemporary favourites to BoboKL, featuring songs like Fly Me to the Moon, Misty, My Funny Valentine, From the Start and Don’t Know Why.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -992,7 +994,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1009,12 +1011,12 @@
       "startAt": "2027-01-27T20:30:00+08:00",
       "endAt": "2027-01-27T22:30:00+08:00",
       "price": "RM120",
-      "image": "https://cdn.cloudjoi.com/162749/conversions/cover-8123-a-bollywood-sufi-experience-with-the-empress-collective-web.jpg",
+      "image": "https://cdn.cloudjoi.com/162802/conversions/cover-8123-a-bollywood-sufi-experience-with-the-empress-collective-web.jpg",
       "url": "https://www.cloudjoi.com/shows/8123-a-bollywood-sufi-experience-with-the-empress-collective",
       "source": "CloudJoi",
       "description": "The Empress Collective brings together the soul of Sufi music and the magic of Bollywood, featuring hits like Channa Mereya, Tujh Mein Rab Dikhta Hai, O Re Piya, Ilahi, Saiyaara and Kal Ho Na Ho.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1033,7 +1035,7 @@
       "source": "Where to Party",
       "description": "Feel the beat and let the night come alive! Join us at MIMI SUPERHOUSE KUALA LUMPUR on Jan 28th for an exciting show featuring 2027新春预热派对: KING ET. Get ready to dance the night away in a mesmeriz",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1052,7 +1054,7 @@
       "source": "CloudJoi",
       "description": "CHEAPEST IN TOWN! Yap SomeMore presents TELL ME A JOKE EVERY WEDNESDAYS & THURSDAYS at KL Comedy Corner, Sunway. This is where we get experimental, chaotic, panic slightly (maybe?) and making you",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1073,7 +1075,7 @@
       "source": "Where to Party",
       "description": "DRESSCODE: CHINESE INSPIRED ATTIRE With over 500 million online views, China's viral Tea Rave (茶馆锐舞) makes its official Malaysia debut on 29 January 2027 at REXKL, in the heart of Kuala Lumpur's ",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1092,7 +1094,7 @@
       "source": "Where to Party",
       "description": "The countdown to BLAK Festival begins. For the first time ever, Spanish rawstyle duo The Straikerz (@thestraikerz) are making their highly anticipated Malaysia debut, bringing their signature exp",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1111,7 +1113,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1130,7 +1132,7 @@
       "source": "CloudJoi",
       "description": "Billie Blue Blackstone and Brendan De Cruz bring together timeless folk duets, from Bob Dylan and Joan Baez to Hozier and The Civil Wars, in an intimate evening of storytelling and harmony.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1149,7 +1151,7 @@
       "source": "CloudJoi",
       "description": "Got nothing to do on a Friday or Saturday night? Or maybe you're looking for something fun to do without burning a hole in your wallet? 🌙🎤 YEAH, YOU HEARD THAT RIGHT. A MIDNIGHT COMEDY SHOW?!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1168,7 +1170,7 @@
       "source": "CloudJoi",
       "description": "A Journey Through Love's Greatest Hits. Some songs make us fall in love. Others remind us why we did. Early Bird: 20% OFF until 31st Dec 2026. PROMO CODE: LOVE20 Better Together: 25% OFF Save on ",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1187,7 +1189,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1206,7 +1208,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1225,7 +1227,7 @@
       "source": "CloudJoi",
       "description": "加场开票时间：2026 年 9 月 26 日（六）12:00 PM，点击下面的【Find out more】将导向 ONETIX 正式购票页面",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1244,7 +1246,7 @@
       "source": "CloudJoi",
       "description": "循著你的痕跡，我們慢慢靠近 // 此時只想和你一起 // 隨著我們的氣息，與你共舞",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1265,7 +1267,7 @@
       "source": "Where to Party",
       "description": "Future Sound Asia | Emnine presents Timmy Trumpet, the world's most explosive live performer in electronic music, at Emnine, Hextar World, Empire City on 19 March 2027. Ranked No. 8 in DJ Mag's T",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1284,7 +1286,7 @@
       "source": "CloudJoi",
       "description": "Comedy at The Grand Theatre, Jeffrey Cheah Performing Arts Centre in Subang Jaya. Scheduled for 20 March 2027 at 8:30 pm MYT.",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1305,7 +1307,7 @@
       "source": "Where to Party",
       "description": "BLAK PRESENTS UNREAL X CATHARSIS | KUKO – ALL NIGHT LONG BLAK joins forces with UNREAL and CATHARSIS to present the highly anticipated debut of KUKO for an exclusive ALL NIGHT LONG experience. Kn",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     },
     {
@@ -1324,7 +1326,7 @@
       "source": "CloudJoi",
       "description": "Jason Cheny is heading back to Malaysia! Keep scrolling for more info!",
       "kind": "event",
-      "verifiedAt": "2027-01-01T08:24:51.350Z",
+      "verifiedAt": "2027-01-02T07:45:54.405Z",
       "featured": false
     }
   ],
@@ -1334,7 +1336,7 @@
       "name": "CloudJoi",
       "url": "https://www.cloudjoi.com/",
       "status": "active",
-      "lastChecked": "2027-01-01T08:24:51.350Z",
+      "lastChecked": "2027-01-02T07:45:54.405Z",
       "count": 55,
       "note": "Public Malaysian ticket listings; evening music, concerts and comedy in KL / Selangor. Ticket fees may apply."
     },
@@ -1343,7 +1345,7 @@
       "name": "Where to Party",
       "url": "https://whereto.party/in/kuala-lumpur",
       "status": "active",
-      "lastChecked": "2027-01-01T08:24:51.350Z",
+      "lastChecked": "2027-01-02T07:45:54.405Z",
       "count": 13,
       "note": "Public organizer-submitted club nights. Confirm door policies with the organizer."
     },
@@ -1352,7 +1354,7 @@
       "name": "Luma",
       "url": "https://luma.com/kuala-lumpur",
       "status": "active",
-      "lastChecked": "2027-01-01T08:24:51.350Z",
+      "lastChecked": "2027-01-02T07:45:54.405Z",
       "count": 0,
       "note": "Public events from the Kuala Lumpur city calendar. Only nightlife listings are kept."
     }
